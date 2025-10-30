@@ -33,7 +33,7 @@ class ContactManager:
         query = "DELETE FROM contacts WHERE id = %s"
         self.cursor.execute(query, (contact_id,))
         self.connection.commit()
-        print("🗑Kontakt o‘chirildi!")
+        print("Kontakt o‘chirildi!")
 
     def get_contacts(self):
         self.cursor.execute("SELECT * FROM contacts ORDER BY id")
